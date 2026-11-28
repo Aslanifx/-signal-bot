@@ -17,29 +17,6 @@
  },
  "zones": [
   {
-   "bottom": 28356.75,
-   "dir": "SELL",
-   "id": "NAS100-S1-1113-1830",
-   "mode": 1,
-   "msg_id": 129,
-   "status": "expired",
-   "sym": "NAS100",
-   "t0": 1794582000,
-   "top": 28582.25
-  },
-  {
-   "bottom": 7598.5,
-   "dir": "SELL",
-   "id": "SPX500-S1-1113-1830",
-   "mode": 1,
-   "msg_id": 130,
-   "status": "used",
-   "sym": "SPX500",
-   "t0": 1794582000,
-   "top": 7649.75,
-   "touch_t": 1794784200
-  },
-  {
    "bottom": 7572.0,
    "dir": "SELL",
    "id": "SPX500-S1-1113-1930",
