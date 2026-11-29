@@ -17,17 +17,6 @@
  },
  "zones": [
   {
-   "bottom": 66434.9921875,
-   "dir": "SELL",
-   "id": "BTC-S2-1114-1830",
-   "mode": 2,
-   "msg_id": 135,
-   "status": "expired",
-   "sym": "BTC",
-   "t0": 1794668400,
-   "top": 67391.4375
-  },
-  {
    "bottom": 159.51199340820312,
    "dir": "SELL",
    "id": "USDJPY-S2-1116-0930",
