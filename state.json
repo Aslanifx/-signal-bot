@@ -951,10 +951,11 @@
    "id": "SPX500-B1-1130-2130",
    "mode": 1,
    "msg_id": 326,
-   "status": "active",
+   "status": "used",
    "sym": "SPX500",
    "t0": 1796061600,
-   "top": 7362.0
+   "top": 7362.0,
+   "touch_t": 1796063400
   }
  ]
 }
