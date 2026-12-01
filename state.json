@@ -17,30 +17,6 @@
  },
  "zones": [
   {
-   "bottom": 159.51199340820312,
-   "dir": "SELL",
-   "id": "USDJPY-S2-1116-0930",
-   "mode": 2,
-   "msg_id": 139,
-   "status": "used",
-   "sym": "USDJPY",
-   "t0": 1794808800,
-   "top": 159.84800720214844,
-   "touch_t": 1794810600
-  },
-  {
-   "bottom": 159.5540008544922,
-   "dir": "SELL",
-   "id": "USDJPY-S1-1116-0930",
-   "mode": 1,
-   "msg_id": 140,
-   "status": "used",
-   "sym": "USDJPY",
-   "t0": 1794808800,
-   "top": 159.84800720214844,
-   "touch_t": 1794810900
-  },
-  {
    "bottom": 1.319591999053955,
    "dir": "SELL",
    "id": "GBPUSD-S1-1116-1330",
