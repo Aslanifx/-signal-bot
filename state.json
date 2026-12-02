@@ -868,10 +868,11 @@
    "id": "SPX500-B1-1202-1630",
    "mode": 1,
    "msg_id": 343,
-   "status": "active",
+   "status": "used",
    "sym": "SPX500",
    "t0": 1796216400,
-   "top": 7415.5
+   "top": 7415.5,
+   "touch_t": 1796216400
   }
  ]
 }
