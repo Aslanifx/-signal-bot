@@ -880,10 +880,11 @@
    "id": "SPX500-S1-1203-0330",
    "mode": 1,
    "msg_id": 349,
-   "status": "active",
+   "status": "used",
    "sym": "SPX500",
    "t0": 1796256000,
-   "top": 7436.5
+   "top": 7436.5,
+   "touch_t": 1796257500
   }
  ]
 }
