@@ -17,17 +17,6 @@
  },
  "zones": [
   {
-   "bottom": 3839.199951171875,
-   "dir": "SELL",
-   "id": "XAUUSD-S1-1118-0430",
-   "mode": 1,
-   "msg_id": 185,
-   "status": "expired",
-   "sym": "XAUUSD",
-   "t0": 1794963600,
-   "top": 3892.60009765625
-  },
-  {
    "bottom": 159.28700256347656,
    "dir": "SELL",
    "id": "USDJPY-S1-1118-0830",
