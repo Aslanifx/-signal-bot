@@ -798,10 +798,11 @@
    "id": "US30-B1-1202-1230",
    "mode": 1,
    "msg_id": 340,
-   "status": "active",
+   "status": "used",
    "sym": "US30",
    "t0": 1796202000,
-   "top": 51037.0
+   "top": 51037.0,
+   "touch_t": 1796281200
   },
   {
    "bottom": 25495.140625,
@@ -869,10 +870,11 @@
    "id": "XAUUSD-B2-1203-1030",
    "mode": 2,
    "msg_id": 352,
-   "status": "active",
+   "status": "used",
    "sym": "XAUUSD",
    "t0": 1796281200,
-   "top": 3706.0
+   "top": 3706.0,
+   "touch_t": 1796281500
   }
  ]
 }
