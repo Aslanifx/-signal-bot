@@ -821,10 +821,11 @@
    "id": "XAUUSD-B1-1207-1230",
    "mode": 1,
    "msg_id": 393,
-   "status": "active",
+   "status": "used",
    "sym": "XAUUSD",
    "t0": 1796634000,
-   "top": 3806.5
+   "top": 3806.5,
+   "touch_t": 1796636700
   }
  ]
 }
