@@ -784,10 +784,11 @@
    "id": "NAS100-B1-1207-0330",
    "mode": 1,
    "msg_id": 383,
-   "status": "active",
+   "status": "used",
    "sym": "NAS100",
    "t0": 1796601600,
-   "top": 27068.0
+   "top": 27068.0,
+   "touch_t": 1796601600
   },
   {
    "bottom": 7295.5,
