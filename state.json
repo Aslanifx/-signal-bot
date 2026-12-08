@@ -644,7 +644,7 @@
    "id": "NAS100-S2-1204-0630",
    "mode": 2,
    "msg_id": 362,
-   "status": "active",
+   "status": "expired",
    "sym": "NAS100",
    "t0": 1796353200,
    "top": 27714.25
@@ -655,7 +655,7 @@
    "id": "NAS100-S1-1204-0630",
    "mode": 1,
    "msg_id": 363,
-   "status": "active",
+   "status": "expired",
    "sym": "NAS100",
    "t0": 1796353200,
    "top": 27714.25
