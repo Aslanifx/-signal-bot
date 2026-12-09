@@ -1001,10 +1001,11 @@
    "id": "XAUUSD-B1-1209-1830",
    "mode": 1,
    "msg_id": 447,
-   "status": "active",
+   "status": "used",
    "sym": "XAUUSD",
    "t0": 1796828400,
-   "top": 3812.60009765625
+   "top": 3812.60009765625,
+   "touch_t": 1796830800
   },
   {
    "bottom": 7212.75,
