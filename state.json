@@ -17,40 +17,6 @@
  },
  "zones": [
   {
-   "bottom": 1.0938525199890137,
-   "dir": "BUY",
-   "id": "EURUSD-B1-1125-2030",
-   "mode": 1,
-   "msg_id": 276,
-   "status": "used",
-   "sym": "EURUSD",
-   "t0": 1795626000,
-   "top": 1.095650315284729,
-   "touch_t": 1795785000
-  },
-  {
-   "bottom": 1.3056875467300415,
-   "dir": "BUY",
-   "id": "GBPUSD-B2-1125-2030",
-   "mode": 2,
-   "msg_id": 277,
-   "status": "expired",
-   "sym": "GBPUSD",
-   "t0": 1795626000,
-   "top": 1.3085579872131348
-  },
-  {
-   "bottom": 1.3056875467300415,
-   "dir": "BUY",
-   "id": "GBPUSD-B1-1125-2030",
-   "mode": 1,
-   "msg_id": 278,
-   "status": "expired",
-   "sym": "GBPUSD",
-   "t0": 1795626000,
-   "top": 1.308010220527649
-  },
-  {
    "bottom": 159.0970001220703,
    "dir": "BUY",
    "id": "USDJPY-B1-1126-1430",
