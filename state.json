@@ -1085,10 +1085,11 @@
    "id": "XAUUSD-S1-1210-1930",
    "mode": 1,
    "msg_id": 470,
-   "status": "active",
+   "status": "used",
    "sym": "XAUUSD",
    "t0": 1796918400,
-   "top": 3826.0
+   "top": 3826.0,
+   "touch_t": 1796919000
   }
  ]
 }
