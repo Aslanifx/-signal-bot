@@ -1120,10 +1120,11 @@
    "id": "XAUUSD-S1-1214-1930",
    "mode": 1,
    "msg_id": 515,
-   "status": "active",
+   "status": "used",
    "sym": "XAUUSD",
    "t0": 1797264000,
-   "top": 3737.5
+   "top": 3737.5,
+   "touch_t": 1797264000
   }
  ]
 }
