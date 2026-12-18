@@ -17,18 +17,6 @@
  },
  "zones": [
   {
-   "bottom": 3664.800048828125,
-   "dir": "BUY",
-   "id": "XAUUSD-B2-1203-1030",
-   "mode": 2,
-   "msg_id": 352,
-   "status": "used",
-   "sym": "XAUUSD",
-   "t0": 1796281200,
-   "top": 3706.0,
-   "touch_t": 1796281500
-  },
-  {
    "bottom": 160.74600219726562,
    "dir": "SELL",
    "id": "USDJPY-S1-1203-1230",
