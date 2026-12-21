@@ -978,7 +978,7 @@
    "id": "NAS100-B1-1217-1830",
    "mode": 1,
    "msg_id": 551,
-   "status": "active",
+   "status": "expired",
    "sym": "NAS100",
    "t0": 1797519600,
    "top": 27064.5
@@ -989,7 +989,7 @@
    "id": "US30-B1-1217-1830",
    "mode": 1,
    "msg_id": 552,
-   "status": "active",
+   "status": "expired",
    "sym": "US30",
    "t0": 1797519600,
    "top": 48695.0
@@ -1000,7 +1000,7 @@
    "id": "SPX500-B1-1217-1830",
    "mode": 1,
    "msg_id": 553,
-   "status": "active",
+   "status": "expired",
    "sym": "SPX500",
    "t0": 1797519600,
    "top": 7129.5
