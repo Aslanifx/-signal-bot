@@ -943,7 +943,7 @@
    "id": "USDJPY-S2-1217-1330",
    "mode": 2,
    "msg_id": 545,
-   "status": "active",
+   "status": "expired",
    "sym": "USDJPY",
    "t0": 1797501600,
    "top": 162.1790008544922
