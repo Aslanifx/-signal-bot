@@ -17,18 +17,6 @@
  },
  "zones": [
   {
-   "bottom": 7270.5,
-   "dir": "SELL",
-   "id": "SPX500-S1-1207-1730",
-   "mode": 1,
-   "msg_id": 396,
-   "status": "used",
-   "sym": "SPX500",
-   "t0": 1796652000,
-   "top": 7307.25,
-   "touch_t": 1796652000
-  },
-  {
    "bottom": 7264.0,
    "dir": "SELL",
    "id": "SPX500-S2-1207-1830",
