@@ -17,18 +17,6 @@
  },
  "zones": [
   {
-   "bottom": 7264.0,
-   "dir": "SELL",
-   "id": "SPX500-S2-1207-1830",
-   "mode": 2,
-   "msg_id": 398,
-   "status": "used",
-   "sym": "SPX500",
-   "t0": 1796655600,
-   "top": 7307.25,
-   "touch_t": 1796655900
-  },
-  {
    "bottom": 47156.37890625,
    "dir": "SELL",
    "id": "BTC-S1-1208-0430",
@@ -1035,7 +1023,7 @@
    "id": "ETH-B1-1218-1830",
    "mode": 1,
    "msg_id": 569,
-   "status": "active",
+   "status": "expired",
    "sym": "ETH",
    "t0": 1797606000,
    "top": 1445.25
