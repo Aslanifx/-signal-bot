@@ -17,18 +17,6 @@
  },
  "zones": [
   {
-   "bottom": 3779.0,
-   "dir": "BUY",
-   "id": "XAUUSD-B1-1207-1230",
-   "mode": 1,
-   "msg_id": 393,
-   "status": "used",
-   "sym": "XAUUSD",
-   "t0": 1796634000,
-   "top": 3806.5,
-   "touch_t": 1796636700
-  },
-  {
    "bottom": 7270.5,
    "dir": "SELL",
    "id": "SPX500-S1-1207-1730",
