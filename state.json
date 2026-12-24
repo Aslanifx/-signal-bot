@@ -1033,10 +1033,11 @@
    "id": "ETH-S1-1224-2230",
    "mode": 1,
    "msg_id": 632,
-   "status": "active",
+   "status": "used",
    "sym": "ETH",
    "t0": 1798138800,
-   "top": 1588.0
+   "top": 1588.0,
+   "touch_t": 1798150573
   }
  ]
 }
