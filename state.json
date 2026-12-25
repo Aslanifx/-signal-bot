@@ -17,18 +17,6 @@
  },
  "zones": [
   {
-   "bottom": 3778.10009765625,
-   "dir": "SELL",
-   "id": "XAUUSD-S1-1210-1930",
-   "mode": 1,
-   "msg_id": 470,
-   "status": "used",
-   "sym": "XAUUSD",
-   "t0": 1796918400,
-   "top": 3826.0,
-   "touch_t": 1796919000
-  },
-  {
    "bottom": 1459.6400146484375,
    "dir": "SELL",
    "id": "ETH-S1-1211-0130",
