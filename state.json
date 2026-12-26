@@ -17,18 +17,6 @@
  },
  "zones": [
   {
-   "bottom": 49063.0,
-   "dir": "SELL",
-   "id": "US30-S1-1212-0030",
-   "mode": 1,
-   "msg_id": 484,
-   "status": "used",
-   "sym": "US30",
-   "t0": 1797022800,
-   "top": 49467.0,
-   "touch_t": 1797022800
-  },
-  {
    "bottom": 47544.76953125,
    "dir": "BUY",
    "id": "BTC-B1-1213-0930",
@@ -699,7 +687,7 @@
    "id": "BTC-B2-1223-0030",
    "mode": 2,
    "msg_id": 603,
-   "status": "active",
+   "status": "expired",
    "sym": "BTC",
    "t0": 1797973200,
    "top": 46045.01171875
