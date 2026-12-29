@@ -17,18 +17,6 @@
  },
  "zones": [
   {
-   "bottom": 26262.5,
-   "dir": "BUY",
-   "id": "NAS100-B1-1214-1830",
-   "mode": 1,
-   "msg_id": 512,
-   "status": "used",
-   "sym": "NAS100",
-   "t0": 1797260400,
-   "top": 26560.0,
-   "touch_t": 1797262800
-  },
-  {
    "bottom": 3696.5,
    "dir": "SELL",
    "id": "XAUUSD-S1-1214-1930",
