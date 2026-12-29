@@ -17,18 +17,6 @@
  },
  "zones": [
   {
-   "bottom": 3696.5,
-   "dir": "SELL",
-   "id": "XAUUSD-S1-1214-1930",
-   "mode": 1,
-   "msg_id": 515,
-   "status": "used",
-   "sym": "XAUUSD",
-   "t0": 1797264000,
-   "top": 3737.5,
-   "touch_t": 1797264000
-  },
-  {
    "bottom": 3675.800048828125,
    "dir": "BUY",
    "id": "XAUUSD-B1-1215-0430",
