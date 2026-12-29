@@ -984,10 +984,11 @@
    "id": "XAUUSD-B2-1229-0330",
    "mode": 2,
    "msg_id": 660,
-   "status": "active",
+   "status": "used",
    "sym": "XAUUSD",
    "t0": 1798502400,
-   "top": 3613.800048828125
+   "top": 3613.800048828125,
+   "touch_t": 1798503900
   },
   {
    "bottom": 3597.10009765625,
@@ -995,10 +996,11 @@
    "id": "XAUUSD-B1-1229-0330",
    "mode": 1,
    "msg_id": 661,
-   "status": "active",
+   "status": "used",
    "sym": "XAUUSD",
    "t0": 1798502400,
-   "top": 3611.5
+   "top": 3611.5,
+   "touch_t": 1798503900
   }
  ]
 }
