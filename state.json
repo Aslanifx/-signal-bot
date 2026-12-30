@@ -17,18 +17,6 @@
  },
  "zones": [
   {
-   "bottom": 3712.10009765625,
-   "dir": "SELL",
-   "id": "XAUUSD-S1-1215-1730",
-   "mode": 1,
-   "msg_id": 526,
-   "status": "used",
-   "sym": "XAUUSD",
-   "t0": 1797343200,
-   "top": 3729.800048828125,
-   "touch_t": 1797345300
-  },
-  {
    "bottom": 7058.75,
    "dir": "SELL",
    "id": "SPX500-S2-1215-1830",
