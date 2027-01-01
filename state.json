@@ -1,7 +1,7 @@
 {
  "down_notified": false,
  "fail_runs": 0,
- "hb_day": "2026-12-31",
+ "hb_day": "2027-01-01",
  "hb_ts": 1798364460,
  "last_1h": {
   "BTC": 1798776000,
@@ -948,10 +948,11 @@
    "id": "USDJPY-B2-1231-1730",
    "mode": 2,
    "msg_id": 706,
-   "status": "active",
+   "status": "used",
    "sym": "USDJPY",
    "t0": 1798725600,
-   "top": 162.57899475097656
+   "top": 162.57899475097656,
+   "touch_t": 1798781466
   },
   {
    "bottom": 1.0561892986297607,
