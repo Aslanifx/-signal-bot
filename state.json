@@ -17,17 +17,6 @@
  },
  "zones": [
   {
-   "bottom": 161.9980010986328,
-   "dir": "SELL",
-   "id": "USDJPY-S2-1217-1330",
-   "mode": 2,
-   "msg_id": 545,
-   "status": "expired",
-   "sym": "USDJPY",
-   "t0": 1797501600,
-   "top": 162.1790008544922
-  },
-  {
    "bottom": 26963.5,
    "dir": "SELL",
    "id": "NAS100-S1-1217-1730",
